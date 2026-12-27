@@ -167,43 +167,46 @@
         </div>
       </section>
 
-      <!-- Archive -->
-      <section class="archive" id="archive">
-        <div class="archive__head">
+      <!-- Archive · trail -->
+      <section class="trail" id="archive" aria-label="Archive">
+        <div class="trail__head">
           <h2>Skin, not filters.</h2>
-          <span class="mono">Archive 51—01 / 51—16</span>
+          <span class="mono trail__hint">Move to reveal</span>
         </div>
-        <div class="grid">
-          <figure class="reveal"><div class="ph"><img src="/assets/g-mist.jpg" alt="Face behind misted glass" loading="lazy" /></div><figcaption class="mono"><span>51—02</span><span class="swiss-flag" aria-hidden="true"></span></figcaption></figure>
-          <figure class="reveal"><div class="ph"><img src="/assets/g-pump.jpg" alt="Shield pump bottle with a swatch of cream" loading="lazy" /></div><figcaption class="mono"><span>51—03</span><span class="swiss-flag" aria-hidden="true"></span></figcaption></figure>
-          <figure class="reveal"><div class="ph"><img src="/assets/g-pool.jpg" alt="Shield bottle standing in rippling water" loading="lazy" /></div><figcaption class="mono"><span>51—06</span><span class="swiss-flag" aria-hidden="true"></span></figcaption></figure>
-          <figure class="reveal"><div class="ph"><img src="/assets/g-towel.jpg" alt="Woman in a towel applying cream" loading="lazy" /></div><figcaption class="mono"><span>51—08</span><span class="swiss-flag" aria-hidden="true"></span></figcaption></figure>
-          <figure class="reveal"><div class="ph"><img src="/assets/g-hands.jpg" alt="Woman with eyes closed pressing cream into her cheeks" loading="lazy" /></div><figcaption class="mono"><span>51—10</span><span class="swiss-flag" aria-hidden="true"></span></figcaption></figure>
-          <figure class="reveal"><div class="ph"><img src="/assets/g-profile.jpg" alt="Profile of a woman with wet hair" loading="lazy" /></div><figcaption class="mono"><span>51—13</span><span class="swiss-flag" aria-hidden="true"></span></figcaption></figure>
-          <figure class="reveal"><div class="ph"><img src="/assets/g-lab.jpg" alt="Glass laboratory building at dusk in the Swiss hills" loading="lazy" /></div><figcaption class="mono"><span>51—14</span><span class="swiss-flag" aria-hidden="true"></span></figcaption></figure>
-          <figure class="reveal"><div class="ph"><img src="/assets/g-sachet.jpg" alt="Shield travel sachet next to a stone block" loading="lazy" /></div><figcaption class="mono"><span>51—16</span><span class="swiss-flag" aria-hidden="true"></span></figcaption></figure>
+        <span class="mono trail__count"><span id="trailN">51—01</span> / 51—16</span>
+        <div class="trail__stock" aria-hidden="true">
+          <img src="/assets/g-mist.jpg" alt="Face behind misted glass" data-n="51—02" />
+          <img src="/assets/g-pump.jpg" alt="Shield pump bottle with a swatch of cream" data-n="51—03" />
+          <img src="/assets/g-pool.jpg" alt="Shield bottle standing in rippling water" data-n="51—06" />
+          <img src="/assets/g-towel.jpg" alt="Woman in a towel applying cream" data-n="51—08" />
+          <img src="/assets/g-hands.jpg" alt="Woman with eyes closed pressing cream into her cheeks" data-n="51—10" />
+          <img src="/assets/g-profile.jpg" alt="Profile of a woman with wet hair" data-n="51—13" />
+          <img src="/assets/g-lab.jpg" alt="Glass laboratory building at dusk in the Swiss hills" data-n="51—14" />
+          <img src="/assets/g-sachet.jpg" alt="Shield travel sachet next to a stone block" data-n="51—16" />
         </div>
       </section>
 
     </main>
 
-    <footer class="footer" id="footer">
-      <div class="footer__top">
-        <div class="footer__brand">
-          <p class="footer__pitch">Letters from the lab, four times a year.</p>
-          <form class="signup" onsubmit="event.preventDefault(); this.querySelector('button').textContent='Subscribed';">
-            <input type="email" placeholder="Email address" aria-label="Email address" required />
-            <button type="submit">Subscribe</button>
-          </form>
-        </div>
+    <footer class="footer-l" id="footer">
+      <div class="footer-l__top">
+        <h2 class="footer-l__pitch">Letters from the lab, four times a year.</h2>
+        <form class="signup" onsubmit="event.preventDefault(); this.querySelector('button').textContent='Subscribed';">
+          <input type="email" placeholder="Email address" aria-label="Email address" required />
+          <button type="submit">Subscribe</button>
+        </form>
+      </div>
+      <div class="footer-l__links">
         <div><h4 class="mono">Shop</h4><ul><li><a href="#product">Shield — Face cream</a></li><li><a href="#product">Travel tin</a></li><li><a href="#product">Refill sachets</a></li></ul></div>
         <div><h4 class="mono">Formula51</h4><ul><li><a href="#science">Fraction 8™</a></li><li><a href="#ritual">The ritual</a></li><li><a href="#archive">Archive</a></li></ul></div>
         <div><h4 class="mono">Contact</h4><ul><li><a href="#">Instagram</a></li><li><a href="#">Customer care</a></li><li><a href="#">Stockists</a></li></ul></div>
+        <div><h4 class="mono">Studio</h4><div class="footer-l__addr"><span class="swiss-flag md" aria-label="Switzerland"></span><span>Formula51 AG<br />Bern, Switzerland</span></div></div>
       </div>
-      <div class="footer__bottom mono">
-        <span class="logo logo--wordmark" style="height:12px" role="img" aria-label="Formula51"></span>
-        <span>© 2026 Formula51 AG · Switzerland</span>
-        <span style="display:inline-flex;gap:8px;align-items:center"><span class="swiss-flag"></span>Swiss Skinminimalism</span>
+      <span class="footer-l__mark"><span class="dm" data-text="FORMULA51" aria-label="Formula51"></span></span>
+      <div class="footer-l__bottom mono">
+        <span>© 2026 Formula51 AG</span>
+        <span>Swiss Skinminimalism</span>
+        <a href="#" onclick="event.preventDefault();scrollTo({top:0,behavior:'smooth'})">Back to top ↑</a>
       </div>
     </footer>
 

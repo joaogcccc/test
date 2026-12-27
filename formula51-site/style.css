@@ -231,7 +231,7 @@ button { font: inherit; color: inherit; cursor: pointer; }
   align-items: center;
   min-height: calc(100svh - var(--nav-h));
   padding: 80px var(--gutter);
-  background: var(--off-40);
+  background: #fff;
 }
 .words__label { display: grid; gap: 10px; align-content: start; justify-items: start; align-self: center; }
 .words__label .dm { height: 70px; color: var(--formula); }
@@ -355,7 +355,7 @@ button { font: inherit; color: inherit; cursor: pointer; }
   height: calc(100svh - var(--nav-h));
   min-height: 620px;
   overflow: hidden;
-  background: #3d4a44;
+  background: var(--racing);
   color: #fff;
 }
 .ritual__bg {
