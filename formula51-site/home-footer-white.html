@@ -1,0 +1,214 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Formula51 — Swiss Skinminimalism</title>
+    <meta name="description" content="One formula. Not ten steps. Swiss skincare powered by Fraction 8™." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Inter+Tight:wght@400;500&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="/style.css" />
+  </head>
+  <body>
+    <!-- Nav -->
+    <header class="nav">
+      <a href="#" class="wordmark" aria-label="Formula51 home"><span class="logo logo--wordmark" aria-hidden="true"></span></a>
+      <div class="nav__center mono"><span class="swiss-flag" aria-hidden="true"></span>Swiss Skinminimalism</div>
+      <nav class="nav__links">
+        <a href="#product">Shield</a>
+        <a href="#science">Fraction 8™</a>
+        <a href="#ritual">Ritual</a>
+        <a href="#footer">Contact</a>
+        <a href="#product" class="nav__cart">Shop <span class="nav__count" id="cartCount">0</span></a>
+      </nav>
+    </header>
+
+    <main>
+      <!-- Hero -->
+      <section class="hero">
+        <div class="hero__media">
+          <figure>
+            <img src="/assets/bottle-green.jpg" alt="Formula51 Shield bottle, frosted green glass, on a deep green surface" />
+            <figcaption class="mono">51—01 · Shield, 50 ml</figcaption>
+          </figure>
+          <figure>
+            <img src="/assets/portrait-silver.jpg" alt="Portrait of a silver-haired woman in soft daylight" />
+            <figcaption class="mono">51—15 · Day</figcaption>
+          </figure>
+        </div>
+        <div class="hero__copy">
+          <h1 class="hero__title">The first skincare that activates your skin from the inside out.</h1>
+          <div class="hero__side">
+            <p>Formula51 is not a conventional cream, but an intelligent skin system. Developed in Switzerland and clinically tested for those who value fewer products and measurable results.</p>
+            <div class="reviews">
+              <div class="reviews__faces" aria-hidden="true">
+                <span style="background-image:url(/assets/g-freckles.jpg)"></span>
+                <span style="background-image:url(/assets/g-hands.jpg)"></span>
+                <span style="background-image:url(/assets/g-towel.jpg)"></span>
+                <span style="background-image:url(/assets/portrait-silver.jpg)"></span>
+              </div>
+              <div>
+                <div class="reviews__stars" aria-label="Rated 4.9 out of 5">★★★★★</div>
+                <div class="reviews__score"><b>4.9</b> (1.130 reviews)</div>
+              </div>
+            </div>
+            <div class="btn-row">
+              <a href="#product" class="btn">Shop Shield <span class="mono">€139</span></a>
+              <a href="#science" class="btn btn--ghost">How it works</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Manifesto -->
+      <section class="manifesto" aria-label="Less ritual. More results.">
+        <div class="pills reveal">
+          <span class="pill"><span class="dm" data-text="LESS"></span></span>
+          <span class="pill"><span class="dm" data-text="RITUAL"></span></span>
+          <span class="pill"><span class="dm" data-text="MORE"></span></span>
+          <span class="pill"><span class="dm" data-text="RESULTS"></span></span>
+        </div>
+        <div class="manifesto__row reveal">
+          <span class="logo logo--symbol mark" role="img" aria-label="F51"></span>
+          <div class="manifesto__imgs">
+            <img src="/assets/g-freckles.jpg" alt="Close-up of cream applied under the eye" style="object-position:50% 18%" />
+            <img src="/assets/g-drop.jpg" alt="A single drop of formula falling" style="object-position:50% 40%" />
+          </div>
+          <span class="swiss-flag lg" aria-label="Made in Switzerland"></span>
+        </div>
+      </section>
+
+      <!-- 51 words -->
+      <section class="words">
+        <div class="words__label">
+          <span class="dm" id="wordNum" data-text="01" aria-label="Word count"></span>
+        </div>
+        <div>
+          <p id="fiftyOne">Formula51 is one formula, not ten steps. Developed in Switzerland around Fraction 8™, it replaces a shelf with a single bottle. No decoration. No promises. Only what the skin needs each morning, measured, applied once. That is the whole routine, and the whole brand, in fifty-one words.</p>
+        </div>
+      </section>
+
+
+      <!-- Ritual -->
+      <section class="ritual" id="ritual" aria-label="The ritual">
+        <img class="ritual__bg" src="/assets/face-clean.jpg" alt="Woman with freckles applying Shield under her eye" />
+        <div class="ritual__overlay" aria-hidden="true">
+          <div class="r-box"><span class="r-box__frame"><span class="r-box__scan"></span></span><span class="r-box__tag mono">Apply · 1 pump</span></div>
+          <div class="r-line"></div>
+          <ul class="r-spec">
+            <li><span class="mono">Product</span><b>Shield</b></li>
+            <li><span class="mono">Time</span><b>Day</b></li>
+            <li><span class="mono">Protection</span><b>SPF 20 / UVA</b></li>
+            <li><span class="mono">Steps</span><b>01</b></li>
+            <li><span class="mono">Origin</span><b>CH</b></li>
+          </ul>
+          <div class="r-coords mono"><span id="rLat">46.9480</span>° N &nbsp;·&nbsp; <span id="rLon">7.4474</span>° E</div>
+        </div>
+      </section>
+
+      <!-- Fraction 8 -->
+      <section class="fraction" id="science">
+        <div class="fraction__head">
+          <div>
+            <h2 class="reveal">Fraction 8<sup>™</sup> — eight actives,<br />one measured dose.</h2>
+          </div>
+        </div>
+        <ol class="fractions">
+          <li><span class="mono">F—01</span><h3>Barrier</h3><p>Rebuilds the lipid layer that keeps moisture in.</p><div class="dot-col"></div></li>
+          <li><span class="mono">F—02</span><h3>Hydration</h3><p>Binds water at three depths of the epidermis.</p><div class="dot-col"></div></li>
+          <li><span class="mono">F—03</span><h3>Shield</h3><p>SPF 20 / UVA filters, invisible on every skin tone.</p><div class="dot-col"></div></li>
+          <li><span class="mono">F—04</span><h3>Calm</h3><p>Reduces visible redness and reactivity.</p><div class="dot-col"></div></li>
+          <li><span class="mono">F—05</span><h3>Renewal</h3><p>Supports the skin's own overnight repair cycle.</p><div class="dot-col"></div></li>
+          <li><span class="mono">F—06</span><h3>Tone</h3><p>Evens texture without exfoliating.</p><div class="dot-col"></div></li>
+          <li><span class="mono">F—07</span><h3>Antioxidant</h3><p>Neutralises daily urban and light stress.</p><div class="dot-col"></div></li>
+          <li><span class="mono">F—08</span><h3>Balance</h3><p>Keeps oil and moisture in proportion.</p><div class="dot-col"></div></li>
+        </ol>
+      </section>
+
+      <!-- Product -->
+      <section class="product" id="product">
+        <div class="product__media">
+          <img src="/assets/hero-pack.jpg" alt="Formula51 face cream box and bottle under a soft spotlight" />
+        </div>
+        <div class="product__info">
+          <div class="product__block">
+            <h2 class="product__name">Shield</h2>
+            <div class="tags">
+              <span class="tag fill">Face cream</span><span class="tag">SPF 20</span><span class="tag">UVA</span>
+            </div>
+            <p class="product__desc">One measured application each morning. Protects, hydrates and resets the skin barrier — so the shelf can go.</p>
+          </div>
+          <div class="product__block product__mid">
+            <ul class="spec">
+              <li><span class="mono">Time</span><span>Day</span></li>
+              <li><span class="mono">Protection</span><span>SPF 20 / UVA</span></li>
+              <li><span class="mono">Steps</span><span>01</span></li>
+              <li><span class="mono">Volume</span><span>50 ml · ≈ 90 mornings</span></li>
+              <li><span class="mono">Active</span><span>Fraction 8™</span></li>
+              <li><span class="mono">Origin</span><span>CH — Switzerland</span></li>
+            </ul>
+          </div>
+          <div class="product__block product__buy">
+            <div class="buy">
+              <div class="buy__top">
+                <div class="price">€139</div>
+              </div>
+              <div class="btn-row">
+                <div class="qty" role="group" aria-label="Quantity">
+                  <button type="button" data-qty="-1" aria-label="Decrease">−</button>
+                  <output id="qty">1</output>
+                  <button type="button" data-qty="1" aria-label="Increase">+</button>
+                </div>
+                <button class="btn" id="addToCart" type="button">Add to bag</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Archive -->
+      <section class="archive" id="archive">
+        <div class="archive__head">
+          <h2>Skin, not filters.</h2>
+          <span class="mono">Archive 51—01 / 51—16</span>
+        </div>
+        <div class="grid">
+          <figure class="reveal"><div class="ph"><img src="/assets/g-mist.jpg" alt="Face behind misted glass" loading="lazy" /></div><figcaption class="mono"><span>51—02</span><span class="swiss-flag" aria-hidden="true"></span></figcaption></figure>
+          <figure class="reveal"><div class="ph"><img src="/assets/g-pump.jpg" alt="Shield pump bottle with a swatch of cream" loading="lazy" /></div><figcaption class="mono"><span>51—03</span><span class="swiss-flag" aria-hidden="true"></span></figcaption></figure>
+          <figure class="reveal"><div class="ph"><img src="/assets/g-pool.jpg" alt="Shield bottle standing in rippling water" loading="lazy" /></div><figcaption class="mono"><span>51—06</span><span class="swiss-flag" aria-hidden="true"></span></figcaption></figure>
+          <figure class="reveal"><div class="ph"><img src="/assets/g-towel.jpg" alt="Woman in a towel applying cream" loading="lazy" /></div><figcaption class="mono"><span>51—08</span><span class="swiss-flag" aria-hidden="true"></span></figcaption></figure>
+          <figure class="reveal"><div class="ph"><img src="/assets/g-hands.jpg" alt="Woman with eyes closed pressing cream into her cheeks" loading="lazy" /></div><figcaption class="mono"><span>51—10</span><span class="swiss-flag" aria-hidden="true"></span></figcaption></figure>
+          <figure class="reveal"><div class="ph"><img src="/assets/g-profile.jpg" alt="Profile of a woman with wet hair" loading="lazy" /></div><figcaption class="mono"><span>51—13</span><span class="swiss-flag" aria-hidden="true"></span></figcaption></figure>
+          <figure class="reveal"><div class="ph"><img src="/assets/g-lab.jpg" alt="Glass laboratory building at dusk in the Swiss hills" loading="lazy" /></div><figcaption class="mono"><span>51—14</span><span class="swiss-flag" aria-hidden="true"></span></figcaption></figure>
+          <figure class="reveal"><div class="ph"><img src="/assets/g-sachet.jpg" alt="Shield travel sachet next to a stone block" loading="lazy" /></div><figcaption class="mono"><span>51—16</span><span class="swiss-flag" aria-hidden="true"></span></figcaption></figure>
+        </div>
+      </section>
+
+    </main>
+
+    <footer class="footer-l" id="footer">
+      <div class="footer-l__top">
+        <h2 class="footer-l__pitch">Letters from the lab, four times a year.</h2>
+        <form class="signup" onsubmit="event.preventDefault(); this.querySelector('button').textContent='Subscribed';">
+          <input type="email" placeholder="Email address" aria-label="Email address" required />
+          <button type="submit">Subscribe</button>
+        </form>
+      </div>
+      <div class="footer-l__links">
+        <div><h4 class="mono">Shop</h4><ul><li><a href="#product">Shield — Face cream</a></li><li><a href="#product">Travel tin</a></li><li><a href="#product">Refill sachets</a></li></ul></div>
+        <div><h4 class="mono">Formula51</h4><ul><li><a href="#science">Fraction 8™</a></li><li><a href="#ritual">The ritual</a></li><li><a href="#archive">Archive</a></li></ul></div>
+        <div><h4 class="mono">Contact</h4><ul><li><a href="#">Instagram</a></li><li><a href="#">Customer care</a></li><li><a href="#">Stockists</a></li></ul></div>
+        <div><h4 class="mono">Studio</h4><div class="footer-l__addr"><span class="swiss-flag md" aria-label="Switzerland"></span><span>Formula51 AG<br />Bern, Switzerland</span></div></div>
+      </div>
+      <span class="footer-l__mark"><span class="dm" data-text="FORMULA51" aria-label="Formula51"></span></span>
+      <div class="footer-l__bottom mono">
+        <span>© 2026 Formula51 AG</span>
+        <span>Swiss Skinminimalism</span>
+        <a href="#" onclick="event.preventDefault();scrollTo({top:0,behavior:'smooth'})">Back to top ↑</a>
+      </div>
+    </footer>
+
+    <script src="/main.js"></script>
+  </body>
+</html>
